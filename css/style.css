@@ -48,13 +48,18 @@ nav a{
 nav a:hover{
     color:#00d9ff;
 }
-.container,
-.container2{
+.container{
     display:flex;
-    justify-content:center;
-    gap:30px;
-    flex-wrap:wrap;
+    gap:5%;
+    flex:direction;
     padding:20px;
+}
+.container2{
+    padding-top: 7%;
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+   
 }
 .galeria{
     background:white;
@@ -66,7 +71,7 @@ nav a:hover{
 .empresa{
     color:rgb(255, 255, 255);
     border-radius:10px;
-    
+  
 }
 .container2 img{
     width:100px;
@@ -85,6 +90,12 @@ nav a:hover{
 .galeria2{
     border-bottom:solid rgb(0, 222, 252) ;
     text-align: left;
+}
+.galeria-imagens{
+    padding-bottom: 10%;
+    justify-content: center;
+    align-items: center
+    margin: 0 auto;
 }
 footer{
     background:#00152d;
